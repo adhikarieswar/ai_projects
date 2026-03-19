@@ -1,0 +1,10 @@
+{ 
+  "Version": "2012-10-17", 
+  "Statement": [ 
+    { 
+      "Effect": "Allow", 
+      "Action": "bedrock:InvokeAgent", 
+      "Resource": "arn:aws:bedrock:us-east-1:418052137654:agent/EINBW3YEIW" 
+    } 
+  ] 
+} 
